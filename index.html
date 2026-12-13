@@ -1,1 +1,187 @@
-https://github.com/stephenogal420-art/stephenogal420-art.github.io/tree/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Ogal | Web & Software Developer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    header a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
+    header a:hover { color: var(--accent); }
+    .hero { padding: 4.5rem 0; }
+    .hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
+    .hero span { color: var(--accent); }
+    .hero p { color: var(--muted); max-width: 600px; margin-bottom: 1.75rem; font-size: 1.1rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    section { padding: 3.5rem 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.6rem; margin-bottom: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.2rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag {
+      background: var(--bg);
+      color: var(--accent);
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+    }
+    .links a { color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-right: 1rem; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .skill-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    footer {
+      padding: 2.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <strong>Stephen Ogal</strong>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>Hi, I'm Stephen.<br />I build <span>clean, functional web apps.</span></h1>
+      <p>Web &amp; Software Developer focused on responsive interfaces, practical JavaScript applications, and problem-solving through code.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>Calculator App</h3>
+            <p>A responsive web-based calculator built for fast, accurate arithmetic operations with a clean user interface.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="https://stephenogal420-art.github.io/calculater-app/" target="_blank">Live Demo →</a>
+            <a href="https://github.com/stephenogal420-art/calculater-app" target="_blank">Source Code →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Project Two Title</h3>
+            <p>Briefly describe what problem this app solves, how you built it, and one key feature.</p>
+            <div class="tags">
+              <span class="tag">React / JS</span>
+              <span class="tag">API</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="#">Live Demo →</a>
+            <a href="#">Source Code →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Project Three Title</h3>
+            <p>Briefly describe what problem this app solves, how you built it, and one key feature.</p>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Database</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="#">Live Demo →</a>
+            <a href="#">Source Code →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Tech Stack &amp; Skills</h2>
+      <div class="skills-list">
+        <span class="skill-pill">HTML5</span>
+        <span class="skill-pill">CSS3 / Responsive Design</span>
+        <span class="skill-pill">JavaScript (ES6+)</span>
+        <span class="skill-pill">Git &amp; GitHub</span>
+        <span class="skill-pill">REST APIs</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <p style="color: var(--muted); margin-bottom: 1.25rem;">
+        Open to software development roles, freelance projects, and collaborations.
+      </p>
+      <div class="links">
+        <a href="mailto:your.email@example.com">Email Me →</a>
+        <a href="https://github.com/stephenogal420-art" target="_blank">GitHub →</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn →</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Stephen Ogal · Hosted on GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>

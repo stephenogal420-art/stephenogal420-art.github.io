@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stephen Ogal | Software Engineering Student</title>
+  <title>Stephen Ogal | Web & Software Developer</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -32,20 +32,9 @@
     header a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
     header a:hover { color: var(--accent); }
     .hero { padding: 4.5rem 0; }
-    .badge {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      font-size: 0.85rem;
-      font-weight: 500;
-      padding: 0.3rem 0.8rem;
-      border-radius: 999px;
-      margin-bottom: 1.25rem;
-    }
     .hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
     .hero span { color: var(--accent); }
-    .hero p { color: var(--muted); max-width: 620px; margin-bottom: 1.75rem; font-size: 1.1rem; }
+    .hero p { color: var(--muted); max-width: 600px; margin-bottom: 1.75rem; font-size: 1.1rem; }
     .btn {
       display: inline-block;
       background: var(--accent);
@@ -82,8 +71,6 @@
       border-radius: 4px;
     }
     .links a { color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-right: 1rem; }
-    .skills-group { margin-bottom: 1.5rem; }
-    .skills-group h3 { font-size: 0.95rem; color: var(--muted); margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
     .skills-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
     .skill-pill {
       background: var(--surface);
@@ -107,23 +94,21 @@
       <strong>Stephen Ogal</strong>
       <nav>
         <a href="#projects">Projects</a>
-        <a href="#skills">Tech Stack</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <div class="hero">
-      <div class="badge">Software Engineering Student</div>
-      <h1>Hi, I'm Stephen.<br />Learning, building, and <span>solving problems with code.</span></h1>
-      <p>
-        I'm a Software Engineering student passionate about web development, clean code, and building practical applications from scratch. Currently focused on strengthening my full-stack fundamentals and shipping real-world projects.
-      </p>
-      <a href="#projects" class="btn">Explore My Projects</a>
+      <h1>Hi, I'm Stephen.<br />I build <span>clean, functional web apps.</span></h1>
+      <p>Web &amp; Software Developer focused on responsive interfaces, practical JavaScript applications, and problem-solving through code.</p>
+      <a href="#projects" class="btn">View My Work</a>
     </div>
 
     <section id="projects">
       <h2>Featured Projects</h2>
       <div class="grid">
+        <!-- Project 1: Pre-filled with your Calculator App -->
         <div class="card">
           <div>
             <h3>Calculator App</h3>
@@ -140,12 +125,13 @@
           </div>
         </div>
 
+        <!-- Project 2 Placeholder -->
         <div class="card">
           <div>
             <h3>Project Two Title</h3>
             <p>Briefly describe what problem this app solves, how you built it, and one key feature.</p>
             <div class="tags">
-              <span class="tag">JavaScript</span>
+              <span class="tag">React / JS</span>
               <span class="tag">API</span>
             </div>
           </div>
@@ -155,13 +141,14 @@
           </div>
         </div>
 
+        <!-- Project 3 Placeholder -->
         <div class="card">
           <div>
             <h3>Project Three Title</h3>
             <p>Briefly describe what problem this app solves, how you built it, and one key feature.</p>
             <div class="tags">
-              <span class="tag">Python / SQL</span>
-              <span class="tag">Backend</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Database</span>
             </div>
           </div>
           <div class="links">
@@ -173,42 +160,21 @@
     </section>
 
     <section id="skills">
-      <h2>Tech Stack &amp; Coursework</h2>
-      
-      <div class="skills-group">
-        <h3>Frontend &amp; Web</h3>
-        <div class="skills-list">
-          <span class="skill-pill">HTML5</span>
-          <span class="skill-pill">CSS3 &amp; Responsive Design</span>
-          <span class="skill-pill">JavaScript (ES6+)</span>
-          <span class="skill-pill">DOM Manipulation</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <h3>Programming &amp; Backend</h3>
-        <div class="skills-list">
-          <span class="skill-pill">Python</span>
-          <span class="skill-pill">SQL &amp; Databases</span>
-          <span class="skill-pill">REST APIs</span>
-          <span class="skill-pill">Data Structures &amp; Algorithms</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <h3>Tools &amp; Workflow</h3>
-        <div class="skills-list">
-          <span class="skill-pill">Git &amp; GitHub</span>
-          <span class="skill-pill">VS Code</span>
-          <span class="skill-pill">Command Line / Linux</span>
-        </div>
+      <h2>Tech Stack &amp; Skills</h2>
+      <div class="skills-list">
+        <span class="skill-pill">HTML5</span>
+        <span class="skill-pill">CSS3 / Responsive Design</span>
+        <span class="skill-pill">JavaScript (ES6+)</span>
+        <span class="skill-pill">Git &amp; GitHub</span>
+        <span class="skill-pill">REST APIs</span>
+        <!-- Add your frameworks/languages here (e.g., Python, React, SQL) -->
       </div>
     </section>
 
     <section id="contact">
       <h2>Get In Touch</h2>
       <p style="color: var(--muted); margin-bottom: 1.25rem;">
-        Open to software engineering internships, junior developer roles, and collaborative student projects.
+        Open to software development roles, freelance projects, and collaborations.
       </p>
       <div class="links">
         <a href="mailto:your.email@example.com">Email Me →</a>
@@ -218,8 +184,8 @@
     </section>
 
     <footer>
-      © 2026 Stephen Ogal · Software Engineering Student
+      © 2026 Stephen Ogal · Hosted on GitHub Pages
     </footer>
   </div>
 </body>
-</html>
+</html>r
